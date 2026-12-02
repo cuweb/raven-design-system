@@ -2,14 +2,46 @@ allowBuilds:
   '@parcel/watcher': false
   esbuild: false
 minimumReleaseAgeExclude:
-  - '@storybook/addon-a11y@10.6.8'
-  - '@storybook/addon-docs@10.6.8'
-  - '@storybook/addon-mcp@10.6.8'
-  - '@storybook/addon-vitest@10.6.8'
-  - '@storybook/builder-vite@10.6.8'
+  - '@storybook/addon-a11y@10.6.8 || 11.0.0'
+  - '@storybook/addon-docs@10.6.8 || 11.0.0'
+  - '@storybook/addon-mcp@10.6.8 || 11.0.0'
+  - '@storybook/addon-vitest@10.6.8 || 11.0.0'
+  - '@storybook/builder-vite@10.6.8 || 11.0.0'
   - '@storybook/react-dom-shim@10.6.8'
-  - '@storybook/react-vite@10.6.8'
-  - '@storybook/react@10.6.8'
+  - '@storybook/react-vite@10.6.8 || 11.0.0'
+  - '@storybook/react@10.6.8 || 11.0.0'
   - '@types/google.maps@3.67.0'
-  - eslint-plugin-storybook@10.6.8
-  - storybook@10.6.8
+  - eslint-plugin-storybook@10.6.8 || 10.6.10 || 11.0.0
+  - storybook@10.6.8 || 10.6.10 || 11.0.0
+  - '@chromatic-com/storybook@5.6.1'
+  - '@rollup/rollup-android-arm-eabi@4.69.2'
+  - '@rollup/rollup-android-arm64@4.69.2'
+  - '@rollup/rollup-android-x64@4.69.2'
+  - '@rollup/rollup-darwin-arm64@4.69.2'
+  - '@rollup/rollup-darwin-x64@4.69.2'
+  - '@rollup/rollup-freebsd-arm64@4.69.2'
+  - '@rollup/rollup-freebsd-x64@4.69.2'
+  - '@rollup/rollup-linux-arm-gnueabihf@4.69.2'
+  - '@rollup/rollup-linux-arm-musleabihf@4.69.2'
+  - '@rollup/rollup-linux-arm64-gnu@4.69.2'
+  - '@rollup/rollup-linux-arm64-musl@4.69.2'
+  - '@rollup/rollup-linux-loong64-gnu@4.69.2'
+  - '@rollup/rollup-linux-loong64-musl@4.69.2'
+  - '@rollup/rollup-linux-ppc64-gnu@4.69.2'
+  - '@rollup/rollup-linux-ppc64-musl@4.69.2'
+  - '@rollup/rollup-linux-riscv64-gnu@4.69.2'
+  - '@rollup/rollup-linux-riscv64-musl@4.69.2'
+  - '@rollup/rollup-linux-s390x-gnu@4.69.2'
+  - '@rollup/rollup-linux-x64-gnu@4.69.2'
+  - '@rollup/rollup-linux-x64-musl@4.69.2'
+  - '@rollup/rollup-openbsd-x64@4.69.2'
+  - '@rollup/rollup-openharmony-arm64@4.69.2'
+  - '@rollup/rollup-win32-arm64-msvc@4.69.2'
+  - '@rollup/rollup-win32-ia32-msvc@4.69.2'
+  - '@rollup/rollup-win32-x64-gnu@4.69.2'
+  - '@rollup/rollup-win32-x64-msvc@4.69.2'
+  - '@testing-library/user-event@14.6.14'
+  - playwright-core@1.65.2
+  - playwright@1.65.2
+  - rollup@4.69.2
+  - vite@8.4.1
