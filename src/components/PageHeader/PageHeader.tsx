@@ -9,13 +9,14 @@ export interface PageHeaderProps {
     header: string;
     content?: string;
     metaData?: React.ReactNode;
-    size?: 'sm' | 'md' | 'lg' | 'xl' | 'primary';
     isWhite?: boolean;
     isCenter?: boolean;
     isFullWidth?: boolean;
     noUnderline?: boolean;
     pronoun?: string;
 }
+
+const headingSizes = { h1: 'primary', h2: 'xl', h3: 'lg' } as const;
 
 export const PageHeader = ({
     children,
@@ -25,13 +26,13 @@ export const PageHeader = ({
     postHeader,
     content,
     metaData,
-    size = 'lg',
     isWhite = false,
     isCenter = false,
     isFullWidth = false,
     noUnderline = false,
     pronoun,
 }: PageHeaderProps) => {
+    const size = headingSizes[As];
     const truncatedContent =
         content && content.length > 320 ? `${content.substring(0, 320)}...` : content;
 

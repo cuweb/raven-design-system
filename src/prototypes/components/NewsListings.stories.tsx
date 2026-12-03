@@ -65,7 +65,6 @@ export const NewsListingsComponent: Story = {
                         as="h1"
                         header="News Listings Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -101,7 +100,6 @@ export const NewsListingsComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <StackedList cols="1">
                         {NewsData.slice(0, 6).map(
@@ -157,7 +155,6 @@ export const NewsListingsComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <StackedList cols="2">

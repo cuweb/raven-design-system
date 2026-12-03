@@ -49,7 +49,6 @@ const WideImageWrapper = ({
                 <PageHeader
                     header={title}
                     as={headerType}
-                    size={headerType === 'h1' ? 'primary' : 'xl'}
                     content={content}
                     isWhite={isType !== 'light'}
                     isCenter

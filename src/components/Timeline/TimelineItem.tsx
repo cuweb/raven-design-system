@@ -13,7 +13,7 @@ export const TimelineItem = ({ title, as = 'h2', children, date }: TimelineItemP
             <p>{date}</p>
         </div>
         <div className="cu-timeline__content">
-            <PageHeader as={as} header={title} size="sm" noUnderline />
+            <PageHeader as={as} header={title} noUnderline />
             {children}
         </div>
     </div>
