@@ -42,35 +42,6 @@ const preview: Preview = {
                 transform: unwrapRender,
             },
         },
-        options: {
-            storySort: {
-                order: [
-                    'Overview',
-                    [
-                        'About RDS',
-                        'Changelog',
-                        'Getting Started',
-                        ['Overview', 'Installation', 'Next.js', 'WordPress', 'Accessibility'],
-                        'Stylebook',
-                        'Prototypes',
-                        ['Carleton Homepage', 'cutheme', 'FutureFunder', 'Layouts', 'Components'],
-                    ],
-                    'Components',
-                    [
-                        'Elements',
-                        'Content',
-                        'Media & Banners',
-                        'Navigation',
-                        'Forms',
-                        'Feedback',
-                        'Layout',
-                        'Template Parts',
-                        'Utilities',
-                    ],
-                    '*',
-                ],
-            },
-        },
     },
 };
 
