@@ -65,7 +65,7 @@ export const PageLayout: Story = {
                         as="h1"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Page Template"
-                        size="primary"
+
                         noUnderline
                     />
                 </Section>
@@ -183,7 +183,6 @@ export const PageLayout: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <p>
                         A paragraph can contain <strong>bold text</strong>, <em>italic text</em>,{' '}
@@ -202,7 +201,6 @@ export const PageLayout: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="White Background"
-                        size="lg"
                     />
                     <p>
                         A paragraph can contain <strong>bold text</strong>, <em>italic text</em>,{' '}
@@ -221,7 +219,6 @@ export const PageLayout: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <p>
                         A paragraph can contain <strong>bold text</strong>, <em>italic text</em>,{' '}

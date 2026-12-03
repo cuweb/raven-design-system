@@ -133,7 +133,6 @@ export const CarletonHomepage: Story = {
                     <PageHeader
                         as="h2"
                         header="Protecting Canadians from Mosquito-Borne Diseases"
-                        size="lg"
                         isWhite
                         noUnderline
                     />
@@ -158,7 +157,7 @@ export const CarletonHomepage: Story = {
                 </WideWave>
 
                 <ImageCover image="tory" contentWidth="alignwide">
-                    <PageHeader as="h2" header="Attend Carleton" size="lg" />
+                    <PageHeader as="h2" header="Attend Carleton" />
                     <Column cols="4" maxWidth="alignwide">
                         {NewsData.slice(4, 8).map((item) => (
                             <Card key={`news-${item.id}`}>
@@ -181,7 +180,7 @@ export const CarletonHomepage: Story = {
                 </ImageCover>
 
                 <Section maxWidth="alignwide" contentWidth="alignwide">
-                    <PageHeader as="h2" header="Campus Life" size="lg" />
+                    <PageHeader as="h2" header="Campus Life" />
                     <ImageGrid cols="3" gap="sm" maxWidth="alignwide">
                         <ImageGrid.Image
                             imageUrl={ImageData[2].image}
@@ -212,7 +211,6 @@ export const CarletonHomepage: Story = {
                     <PageHeader
                         as="h2"
                         header="Cheer on the Carleton Ravens "
-                        size="lg"
                         isWhite
                         noUnderline
                     />
@@ -237,7 +235,7 @@ export const CarletonHomepage: Story = {
                 </WideWave>
 
                 <Section bgType="grey" maxWidth="alignfull" contentWidth="alignwide">
-                    <PageHeader as="h2" header="Upcoming Events" size="lg" />
+                    <PageHeader as="h2" header="Upcoming Events" />
                     <Column cols="4" maxWidth="alignwide">
                         {EventData.slice(0, 4).map((item) => (
                             <Card key={`event-${item.id}`} noImage={!item.image}>

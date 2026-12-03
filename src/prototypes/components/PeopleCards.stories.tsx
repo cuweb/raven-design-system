@@ -65,7 +65,6 @@ export const PeopleCardComponent: Story = {
                         as="h1"
                         header="People Card Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -97,7 +96,6 @@ export const PeopleCardComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <Column cols="3">
                         {PeopleData.slice(0, 6).map((item) => (
@@ -147,7 +145,6 @@ export const PeopleCardComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <Column cols="4" maxWidth="alignwide">

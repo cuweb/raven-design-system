@@ -63,7 +63,6 @@ export const TimelineComponent: Story = {
                         as="h1"
                         header="Timeline Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -91,7 +90,6 @@ export const TimelineComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <Timeline>
                         <Timeline.Item date="2022 — Present" title="Senior Developer">
@@ -129,7 +127,6 @@ export const TimelineComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <Timeline>
                         <Timeline.Item date="2022 — Present" title="Senior Developer">

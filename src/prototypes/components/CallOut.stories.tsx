@@ -65,7 +65,6 @@ export const CallOutComponent: Story = {
                         as="h1"
                         header="Call Out Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -106,7 +105,6 @@ export const CallOutComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <CallOut as="h2" justify="center" maxWidth="aligncontent" title="Open House">
                         <MultiParagraph count={1} />
@@ -124,7 +122,6 @@ export const CallOutComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <CallOut as="h2" justify="center" maxWidth="alignsmall" title="Open House">
@@ -143,7 +140,6 @@ export const CallOutComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <CallOut as="h2" justify="center" title="Open House" maxWidth="alignwide">
