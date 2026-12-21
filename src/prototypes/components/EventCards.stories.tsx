@@ -65,7 +65,6 @@ export const EventCardComponent: Story = {
                         as="h1"
                         header="Event Card Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -102,7 +101,6 @@ export const EventCardComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <Column cols="3">
                         {EventData.slice(0, 6).map((item) => (
@@ -167,7 +165,6 @@ export const EventCardComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <Column cols="4" maxWidth="alignwide">

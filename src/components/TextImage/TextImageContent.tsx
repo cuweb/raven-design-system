@@ -10,7 +10,6 @@ export interface TextImageContentProps {
     postHeader?: string;
     content?: string;
     metaData?: React.ReactNode;
-    size?: 'sm' | 'md' | 'lg' | 'xl' | 'primary';
     isCenter?: boolean;
     align?: 'top' | 'center';
     isWhite?: boolean;
@@ -33,7 +32,6 @@ export const TextImageContent = ({
     postHeader,
     content,
     metaData,
-    size,
     isCenter,
     align = 'center',
     isWhite,
@@ -47,7 +45,6 @@ export const TextImageContent = ({
     focalPointY = 50,
     showOnMobile = true,
 }: TextImageContentProps) => {
-    const defaultSize = size ?? (headerType === 'h1' ? 'primary' : 'lg');
     const isAspect = imageMode !== 'stretch';
 
     const effectiveAlign = isCenter ? 'center' : align;
@@ -92,7 +89,6 @@ export const TextImageContent = ({
                         postHeader={postHeader}
                         content={content}
                         metaData={metaData}
-                        size={defaultSize}
                         isWhite={isWhite}
                         noUnderline={noUnderline}
                         pronoun={pronoun}

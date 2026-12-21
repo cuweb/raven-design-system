@@ -134,7 +134,6 @@ export const TableComponent: Story = {
                         as="h1"
                         header="Table Component"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -151,7 +150,6 @@ export const TableComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <Table columns={tableColumns} data={tableData} />
                 </Section>
@@ -167,7 +165,6 @@ export const TableComponent: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                         isCenter
                     />
                     <Table

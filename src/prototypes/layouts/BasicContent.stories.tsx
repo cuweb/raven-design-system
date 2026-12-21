@@ -61,7 +61,6 @@ export const BasicContent: Story = {
                         as="h1"
                         header="Basic Content"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 

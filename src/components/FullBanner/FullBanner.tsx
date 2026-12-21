@@ -86,7 +86,6 @@ const FullBannerWrapper = ({
                         <PageHeader
                             header={title}
                             as={headerType}
-                            size={headerType === 'h1' ? 'primary' : 'lg'}
                             content={content}
                             isWhite
                             noUnderline

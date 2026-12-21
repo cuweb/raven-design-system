@@ -17,6 +17,10 @@ Prefix the change with one of these keywords:
 
 ## [Unreleased]
 
+- _Breaking_ `PageHeader` no longer accepts a `size` prop. Its size is now set by the heading level: `h1` uses `primary`, `h2` uses `xl`, and `h3` uses `lg`.
+- _Changed_ `TextImage` and `TextMedia` no longer accept a `size` prop; their heading size is set by the heading level.
+- _Changed_ `CallOut`, `FullBanner`, and `Timeline` headings now size from their heading level, so `h2` headings render at `xl` and `h3` at `lg`.
+- _Fixed_ `PageHeader` content stays within the `aligncontent` maximum width inside `alignwide` and `alignfull` containers, for left-aligned and centered headers.
 - _Fixed_ Restored Storybook sidebar ordering and About RDS as the first page by migrating sorting to Storybook 11's main configuration.
 - _Added_ `FlexGroup` layout component for content-sized items in a wrapping row or a column, with `direction`, `wrap`, `justify`, `align` and `maxWidth` props.
 - _Added_ `GridGroup` layout component for equal-width responsive grids of one, two or three columns, with a `maxWidth` prop.

@@ -64,7 +64,6 @@ export const CampaignHero = ({
                         preHeader={department}
                         header={title}
                         content={description}
-                        size="primary"
                         isFullWidth
                     >
                         {categories.length > 0 && (

@@ -8,7 +8,6 @@ export interface TextMediaContentProps {
     postHeader?: string;
     content?: string;
     metaData?: React.ReactNode;
-    size?: 'sm' | 'md' | 'lg' | 'xl' | 'primary';
     isWhite?: boolean;
     noUnderline?: boolean;
     pronoun?: string;
@@ -24,15 +23,12 @@ export const TextMediaContent = ({
     postHeader,
     content,
     metaData,
-    size,
     isWhite,
     noUnderline,
     pronoun,
     width,
     align = 'top',
 }: TextMediaContentProps) => {
-    const defaultSize = size ?? (headerType === 'h1' ? 'primary' : 'lg');
-
     const rootClasses = [
         'cu-textmedia__content',
         align === 'center' ? 'cu-textmedia__content--center' : undefined,
@@ -52,7 +48,6 @@ export const TextMediaContent = ({
                     postHeader={postHeader}
                     content={content}
                     metaData={metaData}
-                    size={defaultSize}
                     isWhite={isWhite}
                     noUnderline={noUnderline}
                     pronoun={pronoun}

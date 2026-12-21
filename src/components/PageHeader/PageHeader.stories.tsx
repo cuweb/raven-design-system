@@ -3,7 +3,7 @@ import { PageHeader } from './PageHeader';
 import { Main } from '../Main/Main';
 import { Section } from '../Section/Section';
 
-const sizeOptions = ['sm', 'md', 'lg', 'xl', 'primary'] as const;
+const headingLevels = ['h1', 'h2', 'h3'] as const;
 
 const meta: Meta<typeof PageHeader> = {
     title: 'Components/Media & Banners/Page Header',
@@ -13,10 +13,6 @@ const meta: Meta<typeof PageHeader> = {
         as: {
             control: 'inline-radio',
             options: ['h1', 'h2', 'h3'],
-        },
-        size: {
-            control: 'inline-radio',
-            options: sizeOptions,
         },
     },
     parameters: {
@@ -33,7 +29,6 @@ export const Default: Story = {
     args: {
         header: 'Page Header',
         as: 'h1',
-        size: 'lg',
         content:
             'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis.',
         isWhite: false,
@@ -52,7 +47,6 @@ export const Default: Story = {
 export const WithPreHeader: Story = {
     args: {
         as: 'h1',
-        size: 'lg',
         preHeader: 'Faculty of Science',
         header: 'Department of Biology',
     },
@@ -68,7 +62,6 @@ export const WithPreHeader: Story = {
 export const WithPronoun: Story = {
     args: {
         as: 'h1',
-        size: 'lg',
         header: 'Dr. Jane Smith',
         pronoun: 'she/her',
         content: 'Associate Professor, Department of Computer Science.',
@@ -85,7 +78,6 @@ export const WithPronoun: Story = {
 export const Centered: Story = {
     args: {
         as: 'h1',
-        size: 'lg',
         header: 'Centered Page Header',
         content: 'This variant centers the heading, underline, and content text.',
         isCenter: true,
@@ -102,7 +94,6 @@ export const Centered: Story = {
 export const NoUnderline: Story = {
     args: {
         as: 'h1',
-        size: 'lg',
         header: 'No Underline Variant',
         content: 'The red accent underline is omitted.',
         noUnderline: true,
@@ -116,12 +107,12 @@ export const NoUnderline: Story = {
     ),
 };
 
-export const AllSizes: Story = {
+export const HeadingLevels: Story = {
     render: () => (
         <Main>
             <Section>
-                {sizeOptions.map((size) => (
-                    <PageHeader key={size} header={`Size: ${size}`} size={size} as="h2" />
+                {headingLevels.map((level) => (
+                    <PageHeader key={level} header={`Heading: ${level}`} as={level} />
                 ))}
             </Section>
         </Main>

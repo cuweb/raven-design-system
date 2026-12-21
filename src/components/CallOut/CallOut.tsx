@@ -34,7 +34,6 @@ export const CallOut = ({
             <PageHeader
                 as={as}
                 header={title}
-                size="lg"
                 isCenter={justify === 'center'}
                 noUnderline={false}
             />

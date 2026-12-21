@@ -65,7 +65,6 @@ export const SectionsGroups: Story = {
                         as="h1"
                         header="Sections & Groups"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="primary"
                     />
                 </Section>
 
@@ -96,7 +95,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <MultiParagraph count={2} />
                 </Section>
@@ -108,7 +106,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <MultiParagraph count={2} />
                 </Section>
@@ -120,7 +117,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="White Background"
-                        size="lg"
                     />
                     <MultiParagraph count={2} />
                 </Section>
@@ -132,7 +128,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
                         header="Grey Background"
-                        size="lg"
                     />
                     <MultiParagraph count={2} />
                 </Section>
@@ -144,7 +139,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         header="Grey Background, Consecutive Columns"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="lg"
                         isCenter
                     />
                     <Column cols="3" maxWidth="aligncontent">
@@ -182,7 +176,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         header="Consecutive Grey Backgrounds with Inner Columns"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="lg"
                         isCenter
                     />
                     <Column cols="3">
@@ -222,7 +215,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         header="Grey Background, Consecutive Columns"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="lg"
                         isCenter
                     />
                     <Column cols="3" maxWidth="aligncontent">
@@ -260,7 +252,6 @@ export const SectionsGroups: Story = {
                         as="h2"
                         header="Consecutive Grey Backgrounds with Inner Columns"
                         content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc varius feugiat euismod. Ut ut diam dapibus nisi ullamcorper sollicitudin id vitae turpis."
-                        size="lg"
                         isCenter
                     />
                     <Column cols="3">
