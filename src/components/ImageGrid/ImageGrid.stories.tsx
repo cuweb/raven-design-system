@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Main } from '../Main/Main';
+import { Section } from '../Section/Section';
 import { ImageGrid } from './ImageGrid';
 import { ImageData } from '../../data/ImageData';
 
@@ -169,5 +170,43 @@ export const AlignFull: Story = {
                 <ImageGrid.Image key={id} imageUrl={image} aspectRatio="wide" />
             ))}
         </ImageGrid>
+    ),
+};
+
+export const WithGreyBackground: Story = {
+    render: () => (
+        <>
+            <Section bgType="grey">
+                <ImageGrid cols="3" gap="sm">
+                    {ImageData.slice(0, 3).map(({ id, image }) => (
+                        <ImageGrid.Image key={id} imageUrl={image} />
+                    ))}
+                </ImageGrid>
+            </Section>
+            <br />
+            <Section bgType="grey" maxWidth="alignwide" contentWidth="alignwide">
+                <ImageGrid cols="3" gap="sm" maxWidth="alignwide">
+                    {ImageData.slice(0, 3).map(({ id, image }) => (
+                        <ImageGrid.Image key={id} imageUrl={image} />
+                    ))}
+                </ImageGrid>
+            </Section>
+            <br />
+            <Section bgType="grey" maxWidth="alignfull" contentWidth="alignwide">
+                <ImageGrid cols="3" gap="sm" maxWidth="alignwide">
+                    {ImageData.slice(0, 3).map(({ id, image }) => (
+                        <ImageGrid.Image key={id} imageUrl={image} />
+                    ))}
+                </ImageGrid>
+            </Section>
+            <br />
+            <Section bgType="grey" maxWidth="alignfull" contentWidth="alignfull">
+                <ImageGrid cols="3" gap="sm" maxWidth="alignfull">
+                    {ImageData.slice(0, 3).map(({ id, image }) => (
+                        <ImageGrid.Image key={id} imageUrl={image} />
+                    ))}
+                </ImageGrid>
+            </Section>
+        </>
     ),
 };

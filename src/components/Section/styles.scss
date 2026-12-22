@@ -82,6 +82,16 @@
     }
 }
 
+.cu-section > .has-global-padding > .alignfull {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.cu-section.has-global-padding > .has-global-padding.alignfull > .alignfull {
+    margin-left: var(--rds--root-padding-left);
+    margin-right: var(--rds--root-padding-right);
+}
+
 .cu-section--grey:not(.alignfull),
 .cu-section--black:not(.alignfull),
 .cu-section--light-gradient:not(.alignfull) {

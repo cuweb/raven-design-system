@@ -148,7 +148,7 @@ By default `Section` renders a `<section>` element. Pass `as="div"` when a secti
 
 ## The `contentWidth` prop
 
-When set, `contentWidth` wraps all children in a `cu-section__content` div independently constrained within the outer layout:
+The `contentWidth` prop sets the width of the inner wrapper independently of the outer Section:
 
 | Value            | Inner content width                                   |
 | ---------------- | ----------------------------------------------------- |
@@ -156,7 +156,9 @@ When set, `contentWidth` wraps all children in a `cu-section__content` div indep
 | `"alignwide"`    | 1280px — wider, for card grids and media-rich layouts |
 | `"alignfull"`    | Full viewport width                                   |
 
-Omitting `contentWidth` keeps the existing behaviour: children are direct children of the root and the root's `is-layout-constrained` applies.
+Full-width children stay within the Section's horizontal padding, including when both the Section and its content use `alignfull`.
+
+When omitted, `contentWidth` defaults to `aligncontent`.
 
 ## The `className` prop
 
