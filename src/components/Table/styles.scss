@@ -32,6 +32,25 @@
         background-image: var(--rds--gradient-white-to-pale-grey);
     }
 
+    &__foot-row {
+        border-top: 1px solid var(--rds--color-grey-light);
+        background-image: var(--rds--gradient-white-to-pale-grey);
+    }
+
+    &__foot-text {
+        border-bottom: 1px solid var(--rds--color-grey-light);
+        background-image: var(--rds--gradient-white-to-pale-grey);
+        padding: var(--rds--spacing-x-small);
+        text-align: left;
+        vertical-align: top;
+        font-size: var(--rds--font-size-small);
+
+        @media (width > $rds-media-query-md) {
+            padding-block: var(--rds--spacing-small);
+            padding-inline: var(--rds--spacing-x-small);
+        }
+    }
+
     &__header-cell {
         padding: var(--rds--spacing-x-small);
         text-align: left;

@@ -22,6 +22,7 @@ export interface TableProps {
     colgroup?: number[];
     hasStripes?: boolean;
     hasFooter?: boolean;
+    footerText?: string;
     noWordBreak?: boolean;
     enableRowHeader?: boolean;
     maxWidth?: MaxWidthKeys;
@@ -33,6 +34,7 @@ export const Table = ({
     colgroup,
     hasStripes = false,
     hasFooter = false,
+    footerText,
     noWordBreak = false,
     enableRowHeader = false,
     maxWidth = 'aligncontent',
@@ -74,7 +76,14 @@ export const Table = ({
                     striped={hasStripes}
                     enableRowHeader={enableRowHeader}
                 />
-                {hasFooter && <TableFooter columns={columns} noWordBreak={noWordBreak} />}
+                {(hasFooter || footerText) && (
+                    <TableFooter
+                        columns={columns}
+                        noWordBreak={noWordBreak}
+                        footerText={footerText}
+                        hasFooter={hasFooter}
+                    />
+                )}
             </table>
         </div>
     );

@@ -178,3 +178,12 @@ export const WithFooter: Story = {
         hasFooter: true,
     },
 };
+
+export const WithFooterAndText: Story = {
+    args: {
+        data: tableData,
+        columns,
+        hasFooter: true,
+        footerText: 'This is the footer text',
+    },
+};
